@@ -81,6 +81,12 @@ antivirus software may be wary for the same reason.
 - **Ctrl+Shift+H**: hide or show everything.
 - **Demo mode** (tray menu or Settings → General): a simulated race, to place
   and adjust everything without opening iRacing.
+- **Streaming with OBS**: in **Settings → OBS**, turn on "Server for OBS" and
+  copy the address of each widget you want (for example
+  `http://127.0.0.1:8181/standings`). In OBS, add a **Browser** source with
+  that address: the widget shows with a transparent background, even with
+  Game Capture, and even if it is turned off on your screen. It is only
+  reachable from your own PC.
 
 ### Good to know
 
@@ -173,6 +179,12 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
 - **Ctrl+Shift+H**: ocultar o mostrar todo.
 - **Modo demo** (menú de la bandeja o Ajustes → General): una carrera simulada
   para colocar y ajustar todo sin abrir iRacing.
+- **Directos con OBS**: en **Ajustes → OBS**, activa "Servidor para OBS" y
+  copia la dirección de cada widget que quieras (por ejemplo
+  `http://127.0.0.1:8181/standings`). En OBS, añade una **Fuente de
+  navegador** con esa dirección: el widget sale con fondo transparente,
+  aunque uses "Captura de juego" y aunque lo tengas desactivado en tu
+  pantalla. Solo se puede abrir desde tu propio PC.
 
 ### Conviene saber
 
