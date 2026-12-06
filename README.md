@@ -35,9 +35,10 @@ installer, no account, no internet connection: unzip it and run it.
 - **Pit helper**: distance to the pit cones (learned), speed limit, braking
   warnings and what you asked for in the stop.
 - **Rejoin**: after going off or spinning, tells you whether to wait or the
-  way is clear.
-- **Coach**: gear, minimum speed and braking point for every corner, learned
-  from your best clean lap (or from the fastest driver in your car).
+  way is clear; after a track cut, tells you to slow down.
+- **Coach**: gear, minimum speed and braking point for every corner. It
+  learns your best take on each corner, even from laps with a mistake
+  elsewhere (or uses the fastest lap seen in your car).
 - **LED panels**: flag, gear with shift lights, and start lights.
 - Six languages: English, Spanish, French, Italian, Portuguese and German.
 
@@ -106,9 +107,10 @@ instalador, sin cuenta y sin conexión a internet: se descomprime y se ejecuta.
 - **Boxes**: distancia a los conos (aprendida), límite de velocidad, avisos de
   frenada y lo pedido para la parada.
 - **Reincorporación**: al salirte o trompear, te dice si esperar o si la vía
-  está libre.
-- **Copiloto**: marcha, velocidad mínima y punto de frenada de cada curva,
-  aprendidos de tu mejor vuelta limpia (o del más rápido con tu coche).
+  está libre; si recortas, te avisa de que levantes.
+- **Copiloto**: marcha, velocidad mínima y punto de frenada de cada curva.
+  Aprende tu mejor paso por cada curva, aunque la vuelta tenga un error en
+  otro sitio (o usa la vuelta más rápida vista con tu coche).
 - **Paneles LED**: bandera, marcha con luces de cambio y semáforo de salida.
 - Seis idiomas: español, inglés, francés, italiano, portugués y alemán.
 
