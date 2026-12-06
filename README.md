@@ -4,7 +4,9 @@
 
 [**⬇ Download the latest version / Descargar la última versión**](https://github.com/deltaoverlay/deltaoverlay/releases/latest)
 
-<!-- Capturas: añadir aquí imágenes de los widgets (por ejemplo images/relative.png). -->
+![DeltaOverlay: standings, relative, coach, delta, radar, inputs, track map and fuel](img/en/overview.png)
+
+<sub>Images from the built-in demo race · Imágenes de la carrera de demostración incluida</sub>
 
 [English](#english) · [Español](#español)
 
@@ -13,7 +15,7 @@
 ## English
 
 DeltaOverlay is a lightweight, native overlay for iRacing on Windows. No
-installer, no account, no internet connection: unzip it and run it.
+installer and no account: unzip it and run it.
 
 > Test version. DeltaOverlay is not an official iRacing product and is not
 > affiliated with iRacing.com Motorsport Simulations.
@@ -39,8 +41,19 @@ installer, no account, no internet connection: unzip it and run it.
 - **Coach**: gear, minimum speed and braking point for every corner. It
   learns your best take on each corner, even from laps with a mistake
   elsewhere (or uses the fastest lap seen in your car).
-- **LED panels**: flag, gear with shift lights, and start lights.
+- **LED panels**: flag, and gear with shift lights.
+- **Start lights** like a real gantry, which also warn about the pit limiter.
+- **Colour themes** (dark, carbon, night blue, high contrast), plus your own
+  background, text and highlight colours for Relative, Standings and the map.
+- Starts with Windows if you want, and lets you know when there is a new
+  version.
 - Six languages: English, Spanish, French, Italian, Portuguese and German.
+
+| | |
+|:-:|:-:|
+| ![Relative](img/en/relative.png) | ![Coach](img/en/coach.png) |
+| ![Pit helper](img/en/pit.png) | ![Rejoin](img/en/rejoin.png) |
+| ![Start lights](img/en/ledlights.png) | ![Fuel](img/en/fuel.png) |
 
 ### Getting started
 
@@ -70,9 +83,14 @@ antivirus software may be wary for the same reason.
 
 - It does not work in VR.
 - Settings are saved in `%APPDATA%\DeltaOverlay`.
-- Nothing is sent anywhere. If something goes wrong, turn on **Settings →
-  General → Save diagnostics next to the program**, and send the `diagnostico` folder that appears
-  next to the program, along with what you were doing.
+- The only connection it makes: at startup it asks GitHub for the latest
+  version number, to tell you about updates. Nothing about you is sent and
+  nothing is downloaded. You can turn it off in **Settings → General →
+  Notify about new versions**.
+- If something goes wrong, turn on **Settings → General → Save diagnostics
+  next to the program**, and send the `diagnostico` folder that appears next
+  to the program, along with what you were doing. It stays on your PC until
+  you send it.
 
 ### Bugs and ideas
 
@@ -84,7 +102,7 @@ what happened.
 ## Español
 
 DeltaOverlay es un overlay nativo y ligero para iRacing en Windows. Sin
-instalador, sin cuenta y sin conexión a internet: se descomprime y se ejecuta.
+instalador y sin cuenta: se descomprime y se ejecuta.
 
 > Versión de prueba. DeltaOverlay no es un producto oficial de iRacing ni está
 > relacionado con iRacing.com Motorsport Simulations.
@@ -111,8 +129,19 @@ instalador, sin cuenta y sin conexión a internet: se descomprime y se ejecuta.
 - **Copiloto**: marcha, velocidad mínima y punto de frenada de cada curva.
   Aprende tu mejor paso por cada curva, aunque la vuelta tenga un error en
   otro sitio (o usa la vuelta más rápida vista con tu coche).
-- **Paneles LED**: bandera, marcha con luces de cambio y semáforo de salida.
+- **Paneles LED**: bandera y marcha con luces de cambio.
+- **Semáforo de salida** como el de los circuitos, que avisa también del
+  limitador de boxes.
+- **Temas de color** (oscuro, carbono, azul noche, alto contraste) y colores
+  propios de fondo, texto y resaltado para Relative, Standings y el mapa.
+- Puede arrancar con Windows y avisa cuando hay una versión nueva.
 - Seis idiomas: español, inglés, francés, italiano, portugués y alemán.
+
+| | |
+|:-:|:-:|
+| ![Relative](img/es/relative.png) | ![Copiloto](img/es/coach.png) |
+| ![Boxes](img/es/pit.png) | ![Reincorporación](img/es/rejoin.png) |
+| ![Semáforo](img/es/ledlights.png) | ![Combustible](img/es/fuel.png) |
 
 ### Cómo empezar
 
@@ -143,9 +172,12 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
 
 - No funciona en realidad virtual.
 - La configuración se guarda en `%APPDATA%\DeltaOverlay`.
-- No se envía nada a ningún sitio. Si algo falla, activa **Ajustes → General →
-  Guardar diagnóstico junto al programa** y manda la carpeta `diagnostico` que aparece junto al
-  programa, contando qué hacías.
+- La única conexión que hace: al arrancar pregunta a GitHub cuál es la última
+  versión, para avisarte de las nuevas. No envía nada tuyo ni descarga nada.
+  Se puede desactivar en **Ajustes → General → Avisar de versiones nuevas**.
+- Si algo falla, activa **Ajustes → General → Guardar diagnóstico junto al
+  programa** y manda la carpeta `diagnostico` que aparece junto al programa,
+  contando qué hacías. Se queda en tu PC hasta que tú la mandes.
 
 ### Fallos e ideas
 
