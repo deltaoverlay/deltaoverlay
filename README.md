@@ -25,14 +25,16 @@ installer and no account: unzip it and run it.
 - **Relative** with stopwatch-style gaps, out-lap marker and lapped cars in
   colour (red: lapping you · blue: a lap down).
 - **Standings** by class with SOF, country flags, estimated iRating change,
-  positions gained, pit stops, last and best lap.
+  positions gained, pit stops, gap to you on track, last and best lap. Pick
+  which columns to show and in what order.
 - **Radar** with the exact distance to the cars around you.
 - **Track map** with sectors, pit lane, class colours and positions. Some
   tracks come with the map already included; on the rest it is recorded on
   your first clean lap.
 - **Fuel**: average per lap, laps left (also in timed races) and fuel to add.
 - **Inputs**: pedals, gear, steering, a big speed readout and the pit limiter.
-- **Delta** against your best, optimal or session lap.
+- **Delta** against your best, optimal or session lap, next to your current
+  lap time.
 - **Session**: flag, time or laps left, incidents, temperatures.
 - **Pit helper**: distance to the pit cones (learned), speed limit, braking
   warnings and what you asked for in the stop.
@@ -40,7 +42,8 @@ installer and no account: unzip it and run it.
   way is clear; after a track cut, tells you to slow down.
 - **Coach**: gear, minimum speed and braking point for every corner. It
   learns your best take on each corner, even from laps with a mistake
-  elsewhere (or uses the fastest lap seen in your car).
+  elsewhere, and switches to the fastest lap seen in your car when that one
+  is clearly faster (you can also pick one or the other).
 - **LED panels**: flag, and gear with shift lights.
 - **Start lights** like a real gantry, which also warn about the pit limiter.
 - **Colour themes** (dark, carbon, night blue, high contrast), plus your own
@@ -112,7 +115,8 @@ instalador y sin cuenta: se descomprime y se ejecuta.
 - **Relative** con gaps cronometrados, marca de vuelta de salida y doblados en
   color (rojo: te dobla · azul: va una vuelta por detrás).
 - **Standings** por clase con SOF, banderas de país, iRating estimado,
-  posiciones ganadas, paradas, última y mejor vuelta.
+  posiciones ganadas, paradas, distancia a ti en pista, última y mejor
+  vuelta. Eliges qué columnas ver y en qué orden.
 - **Radar** con la distancia exacta a los coches de alrededor.
 - **Mapa del circuito** con sectores, pit lane, colores por clase y posiciones.
   Algunos circuitos traen ya el mapa; en los demás se graba en tu primera
@@ -120,7 +124,8 @@ instalador y sin cuenta: se descomprime y se ejecuta.
 - **Combustible**: media por vuelta, vueltas restantes (también en carreras
   por tiempo) y litros a repostar.
 - **Inputs**: pedales, marcha, volante, velocidad grande y limitador de boxes.
-- **Delta** contra tu mejor vuelta, la óptima o la de la sesión.
+- **Delta** contra tu mejor vuelta, la óptima o la de la sesión, junto al
+  tiempo de la vuelta en curso.
 - **Sesión**: bandera, tiempo o vueltas restantes, incidentes, temperaturas.
 - **Boxes**: distancia a los conos (aprendida), límite de velocidad, avisos de
   frenada y lo pedido para la parada.
@@ -128,7 +133,8 @@ instalador y sin cuenta: se descomprime y se ejecuta.
   está libre; si recortas, te avisa de que levantes.
 - **Copiloto**: marcha, velocidad mínima y punto de frenada de cada curva.
   Aprende tu mejor paso por cada curva, aunque la vuelta tenga un error en
-  otro sitio (o usa la vuelta más rápida vista con tu coche).
+  otro sitio, y pasa a la vuelta más rápida vista con tu coche cuando esa va
+  claramente más rápido (también se puede fijar una u otra).
 - **Paneles LED**: bandera y marcha con luces de cambio.
 - **Semáforo de salida** como el de los circuitos, que avisa también del
   limitador de boxes.
