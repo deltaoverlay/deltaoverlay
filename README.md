@@ -29,10 +29,11 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - **Relative** shows each car's class, and **Standings** adds fuel (or
   virtual energy) % and the tyre compound of every car.
 - The session flag shows the distance to the incident under a local yellow.
-- Car brand logos: put your own PNG files in a `Cars` folder next to the
-  program (logos are not included, they are trademarks).
-- Not available in LMU: iRating, licences and incidents. The radar comes
-  turned off (the game has its own).
+- **Brand logos** (not included): create a `Cars` folder next to the program
+  and add one PNG per brand, named after it: `bmw.png`, `porsche.png`,
+  `ferrari.png`…
+- The radar starts turned off because the game has its own; you can turn it
+  on in Settings.
 
 ### Widgets
 
@@ -140,10 +141,11 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
   de combustible (o energía virtual) y el compuesto de neumático de todos.
 - La bandera de la sesión dice a cuántos metros está el incidente con
   amarilla local.
-- Logos de las marcas: pon tus propios PNG en una carpeta `Cars` junto al
-  programa (no se incluyen, son marcas registradas).
-- No disponible en LMU: iRating, licencias e incidentes. El radar viene
-  apagado (el juego ya tiene uno).
+- **Logos de las marcas** (no vienen incluidos): crea una carpeta `Cars` junto
+  al programa y pon un PNG por marca, con su nombre: `bmw.png`,
+  `porsche.png`, `ferrari.png`…
+- El radar viene apagado porque el juego ya trae uno; puedes activarlo en
+  Ajustes.
 
 ### Widgets
 
