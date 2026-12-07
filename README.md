@@ -1,6 +1,6 @@
 # DeltaOverlay
 
-**Free overlay for iRacing** · **Overlay gratuito para iRacing**
+**Free overlay for iRacing and Le Mans Ultimate** · **Overlay gratuito para iRacing y Le Mans Ultimate**
 
 [**⬇ Download the latest version / Descargar la última versión**](https://github.com/deltaoverlay/deltaoverlay/releases/latest)
 
@@ -14,11 +14,25 @@
 
 ## English
 
-DeltaOverlay is a lightweight, native overlay for iRacing on Windows. No
-installer and no account: unzip it and run it.
+DeltaOverlay is a lightweight, native overlay for iRacing and Le Mans
+Ultimate on Windows. No installer and no account: unzip it and run it.
 
-> Test version. DeltaOverlay is not an official iRacing product and is not
-> affiliated with iRacing.com Motorsport Simulations.
+> Test version. DeltaOverlay is not an official product of iRacing or Le Mans
+> Ultimate and is not affiliated with iRacing.com Motorsport Simulations,
+> Motorsport Games or Studio 397.
+
+### Le Mans Ultimate
+
+The game is detected on its own when iRacing is not running, and each game
+keeps its own widget layout and options. In Le Mans Ultimate:
+
+- **Relative** shows each car's class, and **Standings** adds fuel (or
+  virtual energy) % and the tyre compound of every car.
+- The session flag shows the distance to the incident under a local yellow.
+- Car brand logos: put your own PNG files in a `Cars` folder next to the
+  program (logos are not included, they are trademarks).
+- Not available in LMU: iRating, licences and incidents. The radar comes
+  turned off (the game has its own).
 
 ### Widgets
 
@@ -110,11 +124,26 @@ what happened.
 
 ## Español
 
-DeltaOverlay es un overlay nativo y ligero para iRacing en Windows. Sin
-instalador y sin cuenta: se descomprime y se ejecuta.
+DeltaOverlay es un overlay nativo y ligero para iRacing y Le Mans Ultimate en
+Windows. Sin instalador y sin cuenta: se descomprime y se ejecuta.
 
-> Versión de prueba. DeltaOverlay no es un producto oficial de iRacing ni está
-> relacionado con iRacing.com Motorsport Simulations.
+> Versión de prueba. DeltaOverlay no es un producto oficial de iRacing ni de
+> Le Mans Ultimate, ni está relacionado con iRacing.com Motorsport
+> Simulations, Motorsport Games o Studio 397.
+
+### Le Mans Ultimate
+
+El juego se detecta solo cuando iRacing no está abierto, y cada juego guarda
+su propia colocación y opciones de los widgets. En Le Mans Ultimate:
+
+- **Relative** enseña la categoría de cada coche, y **Standings** añade el %
+  de combustible (o energía virtual) y el compuesto de neumático de todos.
+- La bandera de la sesión dice a cuántos metros está el incidente con
+  amarilla local.
+- Logos de las marcas: pon tus propios PNG en una carpeta `Cars` junto al
+  programa (no se incluyen, son marcas registradas).
+- No disponible en LMU: iRating, licencias e incidentes. El radar viene
+  apagado (el juego ya tiene uno).
 
 ### Widgets
 
