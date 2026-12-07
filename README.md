@@ -31,9 +31,11 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - The session flag shows the distance to the incident under a local yellow.
 - **Brand logos** (not included): create a `Cars` folder next to the program
   and add one PNG per brand, named after it: `bmw.png`, `porsche.png`,
-  `ferrari.png`… You can use, for example, the
-  [logo pack from TinyPedal](https://www.danrazor.net/lmu/TinyPedal/lmu_brandlogo.zip):
-  unzip it and copy the PNG files from its `brandlogo` folder into `Cars`.
+  `ferrari.png`… You can use, for example, a
+  [community logo pack made for TinyPedal](https://www.danrazor.net/lmu/TinyPedal/lmu_brandlogo.zip)
+  (danrazor.net): unzip it and copy the PNG files from its `brandlogo`
+  folder into `Cars`. Logos are trademarks of their owners; DeltaOverlay is
+  not affiliated with them or with that pack.
 - The radar starts turned off because the game has its own; you can turn it
   on in Settings.
 
@@ -145,9 +147,11 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
   amarilla local.
 - **Logos de las marcas** (no vienen incluidos): crea una carpeta `Cars` junto
   al programa y pon un PNG por marca, con su nombre: `bmw.png`,
-  `porsche.png`, `ferrari.png`… Puedes usar, por ejemplo, el
-  [pack de logos de TinyPedal](https://www.danrazor.net/lmu/TinyPedal/lmu_brandlogo.zip):
-  descomprímelo y copia los PNG de su carpeta `brandlogo` a `Cars`.
+  `porsche.png`, `ferrari.png`… Puedes usar, por ejemplo, un
+  [pack de logos hecho por la comunidad para TinyPedal](https://www.danrazor.net/lmu/TinyPedal/lmu_brandlogo.zip)
+  (danrazor.net): descomprímelo y copia los PNG de su carpeta `brandlogo` a
+  `Cars`. Los logos son marcas de sus dueños; DeltaOverlay no tiene relación
+  con ellos ni con ese pack.
 - El radar viene apagado porque el juego ya trae uno; puedes activarlo en
   Ajustes.
 
