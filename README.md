@@ -29,6 +29,9 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - **Relative** shows each car's class, and **Standings** adds fuel (or
   virtual energy) % and the tyre compound of every car.
 - The session flag shows the distance to the incident under a local yellow.
+- **Energy**: virtual energy left, use per lap, laps it lasts, a target per
+  lap to make it to the end (or to save a pit stop), how much to add and
+  how many stops are needed.
 - **Brand logos** (not included): create a `Cars` folder next to the program
   and add one PNG per brand, named after it: `bmw.png`, `porsche.png`,
   `ferrari.png`… You can use, for example, a
@@ -145,6 +148,9 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
   de combustible (o energía virtual) y el compuesto de neumático de todos.
 - La bandera de la sesión dice a cuántos metros está el incidente con
   amarilla local.
+- **Energía**: energía virtual que queda, gasto por vuelta, vueltas que
+  aguanta, objetivo por vuelta para llegar al final (o para ahorrarte una
+  parada), cuánto repostar y cuántas paradas hacen falta.
 - **Logos de las marcas** (no vienen incluidos): crea una carpeta `Cars` junto
   al programa y pon un PNG por marca, con su nombre: `bmw.png`,
   `porsche.png`, `ferrari.png`… Puedes usar, por ejemplo, un
