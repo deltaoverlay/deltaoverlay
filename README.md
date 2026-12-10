@@ -32,6 +32,9 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - **Energy**: virtual energy left, use per lap, laps it lasts, a target per
   lap to make it to the end (or to save a pit stop), how much to add and
   how many stops are needed.
+- **Tyres**: temperature of each tyre against the compound's optimum
+  (blue cold, green right, orange/red hot), pressure, tread left, brakes,
+  the compound of each wheel, wear per lap and how many laps they last.
 - **Brand logos** (not included): create a `Cars` folder next to the program
   and add one PNG per brand, named after it: `bmw.png`, `porsche.png`,
   `ferrari.png`… You can use, for example, a
@@ -41,6 +44,7 @@ keeps its own widget layout and options. In Le Mans Ultimate:
   not affiliated with them or with that pack.
 - The radar starts turned off because the game has its own; you can turn it
   on in Settings.
+- The widgets hide while the game is paused (Esc menu, offline).
 
 ### Widgets
 
@@ -91,7 +95,8 @@ Ultimate** (car model, fuel and tyres of every car):
 |:-:|:-:|
 | ![Relative](img/en/relative.png) | ![Coach](img/en/coach.png) |
 | ![Pit helper](img/en/pit.png) | ![Track alerts: rejoin](img/en/rejoin.png) ![Track alerts: multiclass traffic](img/en/traffic.png) |
-| ![Energy (LMU)](img/en/energy.png) | ![Fuel](img/en/fuel.png) |
+| ![Energy (LMU)](img/en/energy.png) | ![Tyres (LMU)](img/en/tyres.png) |
+| ![Fuel](img/en/fuel.png) | |
 | ![Session](img/en/sessioninfo.png) | ![Track map](img/en/trackmap.png) |
 | ![Delta](img/en/delta.png) | ![Inputs](img/en/inputs.png) |
 | ![Start lights](img/en/ledlights.png) | ![LED flag](img/en/ledflag.png) ![LED gear](img/en/ledgear.png) |
@@ -167,6 +172,10 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - **Energía**: energía virtual que queda, gasto por vuelta, vueltas que
   aguanta, objetivo por vuelta para llegar al final (o para ahorrarte una
   parada), cuánto repostar y cuántas paradas hacen falta.
+- **Neumáticos**: temperatura de cada neumático respecto a la óptima del
+  compuesto (azul frío, verde en su punto, naranja/rojo pasado), presión,
+  banda que queda, frenos, el compuesto de cada rueda, desgaste por vuelta
+  y cuántas vueltas aguantan.
 - **Logos de las marcas** (no vienen incluidos): crea una carpeta `Cars` junto
   al programa y pon un PNG por marca, con su nombre: `bmw.png`,
   `porsche.png`, `ferrari.png`… Puedes usar, por ejemplo, un
@@ -176,6 +185,8 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
   con ellos ni con ese pack.
 - El radar viene apagado porque el juego ya trae uno; puedes activarlo en
   Ajustes.
+- Los widgets se ocultan con el juego en pausa (menú de Esc, fuera de
+  línea).
 
 ### Widgets
 
@@ -227,7 +238,8 @@ Ultimate** (modelo de coche, combustible y neumáticos de todos):
 |:-:|:-:|
 | ![Relative](img/es/relative.png) | ![Copiloto](img/es/coach.png) |
 | ![Boxes](img/es/pit.png) | ![Avisos de pista: reincorporación](img/es/rejoin.png) ![Avisos de pista: tráfico multiclase](img/es/traffic.png) |
-| ![Energía (LMU)](img/es/energy.png) | ![Combustible](img/es/fuel.png) |
+| ![Energía (LMU)](img/es/energy.png) | ![Neumáticos (LMU)](img/es/tyres.png) |
+| ![Combustible](img/es/fuel.png) | |
 | ![Sesión](img/es/sessioninfo.png) | ![Mapa](img/es/trackmap.png) |
 | ![Delta](img/es/delta.png) | ![Inputs](img/es/inputs.png) |
 | ![Semáforo](img/es/ledlights.png) | ![Bandera LED](img/es/ledflag.png) ![Marcha LED](img/es/ledgear.png) |
