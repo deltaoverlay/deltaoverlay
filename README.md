@@ -45,7 +45,8 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 ### Widgets
 
 - **Relative** with stopwatch-style gaps, out-lap marker and lapped cars in
-  colour (red: lapping you · blue: a lap down).
+  colour (red: laps ahead of you · blue: lapped), with how many laps
+  (+1L, −2L). The row of a car about to lap you turns red.
 - **Standings** by class with SOF, country flags, estimated iRating change,
   positions gained, pit stops, gap to you on track, last and best lap. Pick
   which columns to show and in what order.
@@ -75,11 +76,21 @@ keeps its own widget layout and options. In Le Mans Ultimate:
   version.
 - Six languages: English, Spanish, French, Italian, Portuguese and German.
 
+**Standings in iRacing** (iRating, licence, country) **and in Le Mans
+Ultimate** (car model, fuel and tyres of every car):
+
+![Standings in iRacing](img/en/standings.png)
+
+![Standings in Le Mans Ultimate](img/en/standings_lmu.png)
+
 | | |
 |:-:|:-:|
 | ![Relative](img/en/relative.png) | ![Coach](img/en/coach.png) |
 | ![Pit helper](img/en/pit.png) | ![Rejoin](img/en/rejoin.png) |
-| ![Start lights](img/en/ledlights.png) | ![Fuel](img/en/fuel.png) |
+| ![Energy (LMU)](img/en/energy.png) | ![Fuel](img/en/fuel.png) |
+| ![Session](img/en/sessioninfo.png) | ![Track map](img/en/trackmap.png) |
+| ![Delta](img/en/delta.png) | ![Inputs](img/en/inputs.png) |
+| ![Start lights](img/en/ledlights.png) | ![LED flag](img/en/ledflag.png) ![LED gear](img/en/ledgear.png) |
 
 ### Getting started
 
@@ -165,7 +176,8 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 ### Widgets
 
 - **Relative** con gaps cronometrados, marca de vuelta de salida y doblados en
-  color (rojo: te dobla · azul: va una vuelta por detrás).
+  color (rojo: te saca vueltas · azul: va doblado), con cuántas vueltas
+  (+1V, −2V). La fila del que está a punto de doblarte se tiñe de rojo.
 - **Standings** por clase con SOF, banderas de país, iRating estimado,
   posiciones ganadas, paradas, distancia a ti en pista, última y mejor
   vuelta. Eliges qué columnas ver y en qué orden.
@@ -196,11 +208,21 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - Puede arrancar con Windows y avisa cuando hay una versión nueva.
 - Seis idiomas: español, inglés, francés, italiano, portugués y alemán.
 
+**Standings en iRacing** (iRating, licencia, país) **y en Le Mans
+Ultimate** (modelo de coche, combustible y neumáticos de todos):
+
+![Standings en iRacing](img/es/standings.png)
+
+![Standings en Le Mans Ultimate](img/es/standings_lmu.png)
+
 | | |
 |:-:|:-:|
 | ![Relative](img/es/relative.png) | ![Copiloto](img/es/coach.png) |
 | ![Boxes](img/es/pit.png) | ![Reincorporación](img/es/rejoin.png) |
-| ![Semáforo](img/es/ledlights.png) | ![Combustible](img/es/fuel.png) |
+| ![Energía (LMU)](img/es/energy.png) | ![Combustible](img/es/fuel.png) |
+| ![Sesión](img/es/sessioninfo.png) | ![Mapa](img/es/trackmap.png) |
+| ![Delta](img/es/delta.png) | ![Inputs](img/es/inputs.png) |
+| ![Semáforo](img/es/ledlights.png) | ![Bandera LED](img/es/ledflag.png) ![Marcha LED](img/es/ledgear.png) |
 
 ### Cómo empezar
 
