@@ -68,8 +68,9 @@ keeps its own widget layout and options. In Le Mans Ultimate:
   is clearly faster (you can also pick one or the other).
 - **LED panels**: flag, and gear with shift lights.
 - **Start lights** like a real gantry, which also warn about the pit limiter.
-- **Colour themes** (dark, carbon, night blue, high contrast), plus your own
-  background, text and highlight colours for Relative, Standings and the map.
+- **Colour themes** (dark, carbon, night blue, high contrast, racing red,
+  track green, purple, petrol) for everything or a different one per
+  widget, and the text size of each widget.
 - Starts with Windows if you want, and lets you know when there is a new
   version.
 - Six languages: English, Spanish, French, Italian, Portuguese and German.
@@ -189,8 +190,9 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - **Paneles LED**: bandera y marcha con luces de cambio.
 - **Semáforo de salida** como el de los circuitos, que avisa también del
   limitador de boxes.
-- **Temas de color** (oscuro, carbono, azul noche, alto contraste) y colores
-  propios de fondo, texto y resaltado para Relative, Standings y el mapa.
+- **Temas de color** (oscuro, carbono, azul noche, alto contraste, rojo
+  racing, verde pista, morado, petróleo) para todo o uno distinto en cada
+  widget, y el tamaño de letra de cada widget.
 - Puede arrancar con Windows y avisa cuando hay una versión nueva.
 - Seis idiomas: español, inglés, francés, italiano, portugués y alemán.
 
