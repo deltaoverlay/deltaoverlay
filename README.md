@@ -58,11 +58,15 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - **Inputs**: pedals, gear, steering, a big speed readout and the pit limiter.
 - **Delta** against your best, optimal or session lap, next to your current
   lap time.
-- **Session**: flag, time or laps left, incidents, temperatures.
+- **Session**: flag (under a yellow, how far ahead the incident is), time or
+  laps left, incidents, temperatures.
 - **Pit helper**: distance to the pit cones (learned), speed limit, braking
   warnings and what you asked for in the stop.
-- **Rejoin**: after going off or spinning, tells you whether to wait or the
-  way is clear; after a track cut, tells you to slow down.
+- **Track alerts**: after going off or spinning, tells you whether to wait
+  or the way is clear; after a track cut, tells you to slow down. While
+  driving in multiclass races, warns about a faster car from another class
+  about to catch you and a slower one you are about to catch: in how many
+  seconds and in which corner (or on a straight).
 - **Coach**: gear, minimum speed and braking point for every corner. It
   learns your best take on each corner, even from laps with a mistake
   elsewhere, and switches to the fastest lap seen in your car when that one
@@ -86,7 +90,7 @@ Ultimate** (car model, fuel and tyres of every car):
 | | |
 |:-:|:-:|
 | ![Relative](img/en/relative.png) | ![Coach](img/en/coach.png) |
-| ![Pit helper](img/en/pit.png) | ![Rejoin](img/en/rejoin.png) |
+| ![Pit helper](img/en/pit.png) | ![Track alerts: rejoin](img/en/rejoin.png) ![Track alerts: multiclass traffic](img/en/traffic.png) |
 | ![Energy (LMU)](img/en/energy.png) | ![Fuel](img/en/fuel.png) |
 | ![Session](img/en/sessioninfo.png) | ![Track map](img/en/trackmap.png) |
 | ![Delta](img/en/delta.png) | ![Inputs](img/en/inputs.png) |
@@ -190,11 +194,15 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - **Inputs**: pedales, marcha, volante, velocidad grande y limitador de boxes.
 - **Delta** contra tu mejor vuelta, la óptima o la de la sesión, junto al
   tiempo de la vuelta en curso.
-- **Sesión**: bandera, tiempo o vueltas restantes, incidentes, temperaturas.
+- **Sesión**: bandera (con amarilla, a cuántos metros está el incidente),
+  tiempo o vueltas restantes, incidentes, temperaturas.
 - **Boxes**: distancia a los conos (aprendida), límite de velocidad, avisos de
   frenada y lo pedido para la parada.
-- **Reincorporación**: al salirte o trompear, te dice si esperar o si la vía
-  está libre; si recortas, te avisa de que levantes.
+- **Avisos de pista**: al salirte o trompear, te dice si esperar o si la vía
+  está libre; si recortas, te avisa de que levantes. Rodando, en carreras
+  multiclase, avisa del más rápido de otra clase que te va a alcanzar y del
+  más lento al que vas a alcanzar: en cuántos segundos y en qué curva (o si
+  es en recta).
 - **Copiloto**: marcha, velocidad mínima y punto de frenada de cada curva.
   Aprende tu mejor paso por cada curva, aunque la vuelta tenga un error en
   otro sitio, y pasa a la vuelta más rápida vista con tu coche cuando esa va
@@ -218,7 +226,7 @@ Ultimate** (modelo de coche, combustible y neumáticos de todos):
 | | |
 |:-:|:-:|
 | ![Relative](img/es/relative.png) | ![Copiloto](img/es/coach.png) |
-| ![Boxes](img/es/pit.png) | ![Reincorporación](img/es/rejoin.png) |
+| ![Boxes](img/es/pit.png) | ![Avisos de pista: reincorporación](img/es/rejoin.png) ![Avisos de pista: tráfico multiclase](img/es/traffic.png) |
 | ![Energía (LMU)](img/es/energy.png) | ![Combustible](img/es/fuel.png) |
 | ![Sesión](img/es/sessioninfo.png) | ![Mapa](img/es/trackmap.png) |
 | ![Delta](img/es/delta.png) | ![Inputs](img/es/inputs.png) |
