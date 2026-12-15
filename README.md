@@ -65,6 +65,11 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - **Lap times**: current lap in big numbers and its sectors, in purple when
   it is the best of your class, green for your personal best and yellow when
   slower, with your last and best lap.
+- **Damage**: in Le Mans Ultimate, the car seen from above with each area
+  of the bodywork in grey, yellow (light) or orange (heavy), punctured or
+  lost wheels, and engine overheating and loose part warnings; in iRacing,
+  the repair time and fast repairs left. In both games, engine water and
+  oil temperature. It hides itself while there is no damage.
 - **Session**: flag (under a yellow, how far ahead the incident is), time or
   laps left, incidents, temperatures.
 - **Pit helper**: distance to the pit cones (learned), speed limit, braking
@@ -100,6 +105,7 @@ Ultimate** (car model, fuel and tyres of every car):
 | ![Pit helper](img/en/pit.png) | ![Track alerts: rejoin](img/en/rejoin.png) ![Track alerts: multiclass traffic](img/en/traffic.png) |
 | ![Energy (LMU)](img/en/energy.png) | ![Tyres (LMU)](img/en/tyres.png) |
 | ![Fuel](img/en/fuel.png) | ![Lap times](img/en/laps.png) |
+| ![Damage](img/en/damage.png) | |
 | ![Session](img/en/sessioninfo.png) | ![Track map](img/en/trackmap.png) |
 | ![Delta](img/en/delta.png) | ![Inputs](img/en/inputs.png) |
 | ![Start lights](img/en/ledlights.png) | ![LED flag](img/en/ledflag.png) ![LED gear](img/en/ledgear.png) |
@@ -211,6 +217,12 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - **Tiempos de vuelta**: la vuelta en curso en grande y sus sectores, en lila
   si es el mejor de tu clase, verde si es tu mejor y amarillo si vas más
   lento, con tu última y mejor vuelta.
+- **Daños**: en Le Mans Ultimate, el coche visto desde arriba con cada zona
+  de la carrocería en gris, amarillo (leve) o naranja (grave), ruedas
+  pinchadas o sueltas, y avisos de motor caliente y pieza suelta; en
+  iRacing, el tiempo de reparación y las reparaciones rápidas que quedan.
+  En los dos juegos, la temperatura del agua y del aceite del motor. Se
+  oculta solo mientras no hay daños.
 - **Sesión**: bandera (con amarilla, a cuántos metros está el incidente),
   tiempo o vueltas restantes, incidentes, temperaturas.
 - **Boxes**: distancia a los conos (aprendida), límite de velocidad, avisos de
@@ -246,6 +258,7 @@ Ultimate** (modelo de coche, combustible y neumáticos de todos):
 | ![Boxes](img/es/pit.png) | ![Avisos de pista: reincorporación](img/es/rejoin.png) ![Avisos de pista: tráfico multiclase](img/es/traffic.png) |
 | ![Energía (LMU)](img/es/energy.png) | ![Neumáticos (LMU)](img/es/tyres.png) |
 | ![Combustible](img/es/fuel.png) | ![Tiempos de vuelta](img/es/laps.png) |
+| ![Daños](img/es/damage.png) | |
 | ![Sesión](img/es/sessioninfo.png) | ![Mapa](img/es/trackmap.png) |
 | ![Delta](img/es/delta.png) | ![Inputs](img/es/inputs.png) |
 | ![Semáforo](img/es/ledlights.png) | ![Bandera LED](img/es/ledflag.png) ![Marcha LED](img/es/ledgear.png) |
