@@ -1,6 +1,6 @@
 # DeltaOverlay
 
-**Free overlay for iRacing and Le Mans Ultimate** · **Overlay gratuito para iRacing y Le Mans Ultimate**
+**Free overlay for iRacing, Le Mans Ultimate and RaceRoom** · **Overlay gratuito para iRacing, Le Mans Ultimate y RaceRoom**
 
 [**⬇ Download the latest version / Descargar la última versión**](https://github.com/deltaoverlay/deltaoverlay/releases/latest)
 
@@ -14,17 +14,18 @@
 
 ## English
 
-DeltaOverlay is a lightweight, native overlay for iRacing and Le Mans
-Ultimate on Windows. No installer and no account: unzip it and run it.
+DeltaOverlay is a lightweight, native overlay for iRacing, Le Mans Ultimate
+and RaceRoom Racing Experience on Windows. No installer and no account: unzip
+it and run it.
 
-> Test version. DeltaOverlay is not an official product of iRacing or Le Mans
-> Ultimate and is not affiliated with iRacing.com Motorsport Simulations,
-> Motorsport Games or Studio 397.
+> Test version. DeltaOverlay is not an official product of iRacing, Le Mans
+> Ultimate or RaceRoom and is not affiliated with iRacing.com Motorsport
+> Simulations, Motorsport Games, Studio 397 or the makers of RaceRoom.
 
 ### Le Mans Ultimate
 
-The game is detected on its own when iRacing is not running, and each game
-keeps its own widget layout and options. In Le Mans Ultimate:
+The game is detected on its own, and each game keeps its own widget layout
+and options. In Le Mans Ultimate:
 
 - **Relative** shows each car's class, and **Standings** adds fuel (or
   virtual energy) % and the tyre compound of every car.
@@ -45,6 +46,21 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - The radar starts turned off because the game has its own; you can turn it
   on in Settings.
 - The widgets hide while the game is paused (Esc menu, offline).
+
+### RaceRoom
+
+- Car, class and team names come from the game's own data, so they always
+  match the game.
+- **Penalties** show their type: a stop and go with the seconds to stop
+  (in red), or a drive-through.
+- **Damage**: engine, gearbox and suspension with how much is left, and
+  whether the aero is damaged.
+- **Tyres**: temperature across each tyre, pressure, tread left and brakes.
+- **Brand logos**: the same `Cars` folder as in Le Mans Ultimate. The
+  TinyPedal pack lacks many RaceRoom brands: add a PNG named after the brand
+  (`KTM.png`, `Volvo.png`…).
+- No radar (the game doesn't say who is alongside you), and no fuel or tyres
+  of other cars in Standings.
 
 ### Widgets
 
@@ -68,8 +84,9 @@ keeps its own widget layout and options. In Le Mans Ultimate:
 - **Damage**: in Le Mans Ultimate, the car seen from above with each area
   of the bodywork in grey, yellow (light) or orange (heavy), punctured or
   lost wheels, and engine overheating and loose part warnings; in iRacing,
-  the repair time and fast repairs left. In both games, engine water and
-  oil temperature. It hides itself while there is no damage.
+  the repair time and fast repairs left; in RaceRoom, engine, gearbox,
+  aero and suspension. In all of them, engine water and oil temperature. It
+  hides itself while there is no damage.
 - **Session**: flag (under a yellow, how far ahead the incident is), time or
   laps left, incidents, temperatures.
 - **Pit helper**: distance to the pit cones (learned), speed limit, braking
@@ -115,8 +132,8 @@ Ultimate** (car model, fuel and tyres of every car):
 1. Download `DeltaOverlay-x.y.z.zip` from
    [Releases](https://github.com/deltaoverlay/deltaoverlay/releases/latest) and
    unzip it anywhere.
-2. Set iRacing to **borderless fullscreen** or **windowed**. No overlay can be
-   seen in exclusive fullscreen.
+2. Set the game to **borderless fullscreen** or **windowed**. No overlay can
+   be seen in exclusive fullscreen.
 3. Run `deltaoverlay.exe`. An icon appears in the system tray, next to the
    clock. The widgets show up when you get on track.
 
@@ -132,7 +149,7 @@ antivirus software may be wary for the same reason.
   a corner to resize it; the mouse wheel also scales it.
 - **Ctrl+Shift+H**: hide or show everything.
 - **Demo mode** (tray menu or Settings → General): a simulated race, to place
-  and adjust everything without opening iRacing.
+  and adjust everything without opening the game.
 - **Streaming with OBS**: in **Settings → OBS**, turn on "Server for OBS" and
   copy the address of each widget you want (for example
   `http://127.0.0.1:8181/standings`). In OBS, add a **Browser** source with
@@ -162,17 +179,18 @@ what happened.
 
 ## Español
 
-DeltaOverlay es un overlay nativo y ligero para iRacing y Le Mans Ultimate en
-Windows. Sin instalador y sin cuenta: se descomprime y se ejecuta.
+DeltaOverlay es un overlay nativo y ligero para iRacing, Le Mans Ultimate y
+RaceRoom Racing Experience en Windows. Sin instalador y sin cuenta: se
+descomprime y se ejecuta.
 
-> Versión de prueba. DeltaOverlay no es un producto oficial de iRacing ni de
-> Le Mans Ultimate, ni está relacionado con iRacing.com Motorsport
-> Simulations, Motorsport Games o Studio 397.
+> Versión de prueba. DeltaOverlay no es un producto oficial de iRacing, Le
+> Mans Ultimate ni RaceRoom, ni está relacionado con iRacing.com Motorsport
+> Simulations, Motorsport Games, Studio 397 ni los creadores de RaceRoom.
 
 ### Le Mans Ultimate
 
-El juego se detecta solo cuando iRacing no está abierto, y cada juego guarda
-su propia colocación y opciones de los widgets. En Le Mans Ultimate:
+El juego se detecta solo, y cada juego guarda su propia colocación y opciones
+de los widgets. En Le Mans Ultimate:
 
 - **Relative** enseña la categoría de cada coche, y **Standings** añade el %
   de combustible (o energía virtual) y el compuesto de neumático de todos.
@@ -197,6 +215,22 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - Los widgets se ocultan con el juego en pausa (menú de Esc, fuera de
   línea).
 
+### RaceRoom
+
+- Los nombres de coches, clases y equipos salen de los datos del propio
+  juego, así que siempre coinciden con los suyos.
+- **Sanciones** con su tipo: stop and go con los segundos de parada (en
+  rojo) o drive-through.
+- **Daños**: motor, cambio y suspensión con lo que les queda, y si la
+  aerodinámica está dañada.
+- **Neumáticos**: temperatura a lo ancho de cada neumático, presión, banda
+  que queda y frenos.
+- **Logos de las marcas**: la misma carpeta `Cars` que en Le Mans Ultimate.
+  Al pack de TinyPedal le faltan muchas marcas de RaceRoom: añade un PNG con
+  el nombre de la marca (`KTM.png`, `Volvo.png`…).
+- Sin radar (el juego no dice quién va a tu lado), ni combustible ni
+  neumáticos de los demás en Standings.
+
 ### Widgets
 
 - **Relative** con gaps cronometrados, marca de vuelta de salida y doblados en
@@ -220,9 +254,10 @@ su propia colocación y opciones de los widgets. En Le Mans Ultimate:
 - **Daños**: en Le Mans Ultimate, el coche visto desde arriba con cada zona
   de la carrocería en gris, amarillo (leve) o naranja (grave), ruedas
   pinchadas o sueltas, y avisos de motor caliente y pieza suelta; en
-  iRacing, el tiempo de reparación y las reparaciones rápidas que quedan.
-  En los dos juegos, la temperatura del agua y del aceite del motor. Se
-  oculta solo mientras no hay daños.
+  iRacing, el tiempo de reparación y las reparaciones rápidas que quedan;
+  en RaceRoom, motor, cambio, aerodinámica y suspensión. En todos, la
+  temperatura del agua y del aceite del motor. Se oculta solo mientras no
+  hay daños.
 - **Sesión**: bandera (con amarilla, a cuántos metros está el incidente),
   tiempo o vueltas restantes, incidentes, temperaturas.
 - **Boxes**: distancia a los conos (aprendida), límite de velocidad, avisos de
@@ -268,7 +303,7 @@ Ultimate** (modelo de coche, combustible y neumáticos de todos):
 1. Descarga `DeltaOverlay-x.y.z.zip` de
    [Releases](https://github.com/deltaoverlay/deltaoverlay/releases/latest) y
    descomprímelo donde quieras.
-2. Pon iRacing en **pantalla completa sin bordes** o **en ventana**. En
+2. Pon el juego en **pantalla completa sin bordes** o **en ventana**. En
    pantalla completa exclusiva no se ve ningún overlay.
 3. Ejecuta `deltaoverlay.exe`. Aparece un icono en la bandeja del sistema,
    junto al reloj. Los widgets salen cuando entras a pista.
@@ -286,7 +321,7 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
   lo escala.
 - **Ctrl+Shift+H**: ocultar o mostrar todo.
 - **Modo demo** (menú de la bandeja o Ajustes → General): una carrera simulada
-  para colocar y ajustar todo sin abrir iRacing.
+  para colocar y ajustar todo sin abrir el juego.
 - **Directos con OBS**: en **Ajustes → OBS**, activa "Servidor para OBS" y
   copia la dirección de cada widget que quieras (por ejemplo
   `http://127.0.0.1:8181/standings`). En OBS, añade una **Fuente de
