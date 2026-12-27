@@ -37,13 +37,18 @@ and options. In Le Mans Ultimate:
 - **Tyres**: temperature of each tyre against the compound's optimum
   (blue cold, green right, orange/red hot), pressure, tread left, brakes,
   the compound of each wheel, wear per lap and how many laps they last.
-- **Brand logos** (not included): create a `Cars` folder next to the program
-  and add one PNG per brand, named after it: `bmw.png`, `porsche.png`,
-  `ferrari.png`… You can use, for example, a
+- **Brand logos**: the program ships none (they are trademarks of their
+  owners), but when a car has no logo it downloads them by itself into a
+  `Cars` folder next to the program: once, the
   [community logo pack made for TinyPedal](https://www.danrazor.net/lmu/TinyPedal/lmu_brandlogo.zip)
-  (danrazor.net): unzip it and copy the PNG files from its `brandlogo`
-  folder into `Cars`. Logos are trademarks of their owners; DeltaOverlay is
-  not affiliated with them or with that pack.
+  (9 MB, danrazor.net) and, for brands that pack lacks, the one from
+  [car-logos-dataset](https://github.com/filippofilip95/car-logos-dataset).
+  Your own PNGs in `Cars` (one per brand, named after it: `bmw.png`,
+  `porsche.png`…) take priority and are never overwritten. A logo that
+  would not stand out from the theme (black on a dark one) is drawn with
+  its tones flipped. Turn it off in **Settings → General → Download missing
+  car logos**. DeltaOverlay is not affiliated with the brands, that pack or
+  that dataset.
 - The radar starts turned off because the game has its own; you can turn it
   on in Settings.
 - The widgets hide while the game is paused (Esc menu, offline).
@@ -57,9 +62,9 @@ and options. In Le Mans Ultimate:
 - **Damage**: engine, gearbox and suspension with how much is left, and
   whether the aero is damaged.
 - **Tyres**: temperature across each tyre, pressure, tread left and brakes.
-- **Brand logos**: the same `Cars` folder as in Le Mans Ultimate. The
-  TinyPedal pack lacks many RaceRoom brands: add a PNG named after the brand
-  (`KTM.png`, `Volvo.png`…).
+- **Brand logos**: downloaded the same way as in Le Mans Ultimate. Brands
+  the TinyPedal pack lacks (KTM, Volvo…) come from car-logos-dataset; for
+  any still missing, add a PNG named after the brand to `Cars`.
 - Online, each driver's **rating and reputation** in Standings and Relative
   (reputation as "R 77", in green, yellow or orange), and the SOF of each
   class.
@@ -108,9 +113,11 @@ and options. In Le Mans Ultimate:
   is clearly faster (you can also pick one or the other).
 - **LED panels**: flag, and gear with shift lights.
 - **Start lights** like a real gantry, which also warn about the pit limiter.
-- **Colour themes** (dark, carbon, night blue, high contrast, racing red,
-  track green, purple, petrol) for everything or a different one per
-  widget, and the text size of each widget.
+- **Colour themes**: thirteen dark ones (dark, carbon, night blue, high
+  contrast, racing red, track green, purple, petrol, graphite, midnight,
+  burgundy, copper, pink) and three light ones with dark text (light,
+  paper, light grey), for everything or a different one per widget, and
+  the text size of each widget. Warnings keep their colour on every theme.
 - Starts with Windows if you want, and lets you know when there is a new
   version.
 - Six languages: English, Spanish, French, Italian, Portuguese and German.
@@ -170,10 +177,13 @@ antivirus software may be wary for the same reason.
 
 - It does not work in VR.
 - Settings are saved in `%APPDATA%\DeltaOverlay`.
-- The only connection it makes: at startup it asks GitHub for the latest
-  version number, to tell you about updates. Nothing about you is sent and
-  nothing is downloaded. You can turn it off in **Settings → General →
-  Notify about new versions**.
+- The connections it makes: at startup it asks GitHub for the latest
+  version number, to tell you about updates (turn it off in **Settings →
+  General → Notify about new versions**). And when a car has no logo, it
+  downloads brand logos: the TinyPedal pack from danrazor.net, once, and
+  single logos through jsDelivr, which only gets the brand name (turn it
+  off in **Settings → General → Download missing car logos**). Nothing
+  about you is sent.
 - If something goes wrong, turn on **Settings → General → Save diagnostics
   next to the program**, and send the `diagnostico` folder that appears next
   to the program, along with what you were doing. It stays on your PC until
@@ -213,13 +223,18 @@ de los widgets. En Le Mans Ultimate:
   compuesto (azul frío, verde en su punto, naranja/rojo pasado), presión,
   banda que queda, frenos, el compuesto de cada rueda, desgaste por vuelta
   y cuántas vueltas aguantan.
-- **Logos de las marcas** (no vienen incluidos): crea una carpeta `Cars` junto
-  al programa y pon un PNG por marca, con su nombre: `bmw.png`,
-  `porsche.png`, `ferrari.png`… Puedes usar, por ejemplo, un
+- **Logos de las marcas**: el programa no trae ninguno (son marcas de sus
+  dueños), pero cuando a un coche le falta el logo los baja solo a una
+  carpeta `Cars` junto al programa: una vez, el
   [pack de logos hecho por la comunidad para TinyPedal](https://www.danrazor.net/lmu/TinyPedal/lmu_brandlogo.zip)
-  (danrazor.net): descomprímelo y copia los PNG de su carpeta `brandlogo` a
-  `Cars`. Los logos son marcas de sus dueños; DeltaOverlay no tiene relación
-  con ellos ni con ese pack.
+  (9 MB, danrazor.net) y, para las marcas que ese pack no tiene, el de
+  [car-logos-dataset](https://github.com/filippofilip95/car-logos-dataset).
+  Tus propios PNG en `Cars` (uno por marca, con su nombre: `bmw.png`,
+  `porsche.png`…) tienen prioridad y nunca se pisan. Un logo que no se
+  distinguiría del tema (negro sobre uno oscuro) se pinta con los tonos al
+  revés. Se desactiva en **Ajustes → General → Bajar los logos de coches
+  que falten**. DeltaOverlay no tiene relación con las marcas, ni con ese
+  pack ni con ese conjunto.
 - El radar viene apagado porque el juego ya trae uno; puedes activarlo en
   Ajustes.
 - Los widgets se ocultan con el juego en pausa (menú de Esc, fuera de
@@ -235,9 +250,10 @@ de los widgets. En Le Mans Ultimate:
   aerodinámica está dañada.
 - **Neumáticos**: temperatura a lo ancho de cada neumático, presión, banda
   que queda y frenos.
-- **Logos de las marcas**: la misma carpeta `Cars` que en Le Mans Ultimate.
-  Al pack de TinyPedal le faltan muchas marcas de RaceRoom: añade un PNG con
-  el nombre de la marca (`KTM.png`, `Volvo.png`…).
+- **Logos de las marcas**: se bajan igual que en Le Mans Ultimate. Las
+  marcas que el pack de TinyPedal no tiene (KTM, Volvo…) salen de
+  car-logos-dataset; si aún falta alguna, pon en `Cars` un PNG con el
+  nombre de la marca.
 - Online, el **rating y la reputación** de cada piloto en Standings y
   Relative (la reputación como "R 77", en verde, amarillo o naranja), y el
   SOF de cada clase.
@@ -289,9 +305,11 @@ de los widgets. En Le Mans Ultimate:
 - **Paneles LED**: bandera y marcha con luces de cambio.
 - **Semáforo de salida** como el de los circuitos, que avisa también del
   limitador de boxes.
-- **Temas de color** (oscuro, carbono, azul noche, alto contraste, rojo
-  racing, verde pista, morado, petróleo) para todo o uno distinto en cada
-  widget, y el tamaño de letra de cada widget.
+- **Temas de color**: trece oscuros (oscuro, carbono, azul noche, alto
+  contraste, rojo racing, verde pista, morado, petróleo, grafito,
+  medianoche, burdeos, cobre, rosa) y tres claros con letra oscura (claro,
+  papel, gris claro), para todo o uno distinto en cada widget, y el tamaño
+  de letra de cada widget. Los avisos mantienen su color con cualquier tema.
 - Puede arrancar con Windows y avisa cuando hay una versión nueva.
 - Seis idiomas: español, inglés, francés, italiano, portugués y alemán.
 
@@ -351,9 +369,13 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
 
 - No funciona en realidad virtual.
 - La configuración se guarda en `%APPDATA%\DeltaOverlay`.
-- La única conexión que hace: al arrancar pregunta a GitHub cuál es la última
-  versión, para avisarte de las nuevas. No envía nada tuyo ni descarga nada.
-  Se puede desactivar en **Ajustes → General → Avisar de versiones nuevas**.
+- Las conexiones que hace: al arrancar pregunta a GitHub cuál es la última
+  versión, para avisarte de las nuevas (se desactiva en **Ajustes → General
+  → Avisar de versiones nuevas**). Y cuando a un coche le falta el logo,
+  baja logos de marcas: el pack de TinyPedal de danrazor.net, una vez, y
+  logos sueltos por jsDelivr, al que solo le llega el nombre de la marca
+  (se desactiva en **Ajustes → General → Bajar los logos de coches que
+  falten**). No envía nada tuyo.
 - Si algo falla, activa **Ajustes → General → Guardar diagnóstico junto al
   programa** y manda la carpeta `diagnostico` que aparece junto al programa,
   contando qué hacías. Se queda en tu PC hasta que tú la mandes.
