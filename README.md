@@ -28,7 +28,8 @@ The game is detected on its own, and each game keeps its own widget layout
 and options. In Le Mans Ultimate:
 
 - **Relative** shows each car's class, and **Standings** adds fuel (or
-  virtual energy) % and the tyre compound of every car.
+  virtual energy) % and the tyre compound of every car, and online, each
+  driver's country flag.
 - The session flag shows the distance to the incident under a local yellow.
 - **Energy**: virtual energy left, use per lap, laps it lasts, a target per
   lap to make it to the end (or to save a pit stop), how much to add and
@@ -59,17 +60,22 @@ and options. In Le Mans Ultimate:
 - **Brand logos**: the same `Cars` folder as in Le Mans Ultimate. The
   TinyPedal pack lacks many RaceRoom brands: add a PNG named after the brand
   (`KTM.png`, `Volvo.png`…).
-- No radar (the game doesn't say who is alongside you), and no fuel or tyres
-  of other cars in Standings.
+- Online, each driver's **rating and reputation** in Standings and Relative
+  (reputation as "R 77", in green, yellow or orange), and the SOF of each
+  class.
+- No radar (the game doesn't say who is alongside you), no country flags,
+  and no fuel or tyres of other cars in Standings.
 
 ### Widgets
 
 - **Relative** with stopwatch-style gaps, out-lap marker and lapped cars in
   colour (red: laps ahead of you · blue: lapped), with how many laps
   (+1L, −2L). The row of a car about to lap you turns red.
-- **Standings** by class with SOF, country flags, estimated iRating change,
-  positions gained, pit stops, gap to you on track, last and best lap. Pick
-  which columns to show and in what order.
+- **Standings** by class with SOF and number of cars, country flags,
+  licence with safety rating, estimated iRating change, positions gained,
+  pit stops, last stop (lap and time in the pit lane), gap to you on track,
+  last and best lap and tyre compound. Pick which columns to show and in
+  what order.
 - **Radar** with the exact distance to the cars around you.
 - **Track map** with sectors, pit lane, class colours and positions. Some
   tracks come with the map already included; on the rest it is recorded on
@@ -156,6 +162,9 @@ antivirus software may be wary for the same reason.
   that address: the widget shows with a transparent background, even with
   Game Capture, and even if it is turned off on your screen. It is only
   reachable from your own PC.
+- **Your channels**: in **Settings → Socials**, write your Twitch, YouTube,
+  Kick or TikTok channel and it shows with its icon in the Standings
+  header, at the size you choose.
 
 ### Good to know
 
@@ -193,7 +202,8 @@ El juego se detecta solo, y cada juego guarda su propia colocación y opciones
 de los widgets. En Le Mans Ultimate:
 
 - **Relative** enseña la categoría de cada coche, y **Standings** añade el %
-  de combustible (o energía virtual) y el compuesto de neumático de todos.
+  de combustible (o energía virtual) y el compuesto de neumático de todos,
+  y online, la bandera del país de cada piloto.
 - La bandera de la sesión dice a cuántos metros está el incidente con
   amarilla local.
 - **Energía**: energía virtual que queda, gasto por vuelta, vueltas que
@@ -228,17 +238,22 @@ de los widgets. En Le Mans Ultimate:
 - **Logos de las marcas**: la misma carpeta `Cars` que en Le Mans Ultimate.
   Al pack de TinyPedal le faltan muchas marcas de RaceRoom: añade un PNG con
   el nombre de la marca (`KTM.png`, `Volvo.png`…).
-- Sin radar (el juego no dice quién va a tu lado), ni combustible ni
-  neumáticos de los demás en Standings.
+- Online, el **rating y la reputación** de cada piloto en Standings y
+  Relative (la reputación como "R 77", en verde, amarillo o naranja), y el
+  SOF de cada clase.
+- Sin radar (el juego no dice quién va a tu lado), ni banderas de país, ni
+  combustible ni neumáticos de los demás en Standings.
 
 ### Widgets
 
 - **Relative** con gaps cronometrados, marca de vuelta de salida y doblados en
   color (rojo: te saca vueltas · azul: va doblado), con cuántas vueltas
   (+1V, −2V). La fila del que está a punto de doblarte se tiñe de rojo.
-- **Standings** por clase con SOF, banderas de país, iRating estimado,
-  posiciones ganadas, paradas, distancia a ti en pista, última y mejor
-  vuelta. Eliges qué columnas ver y en qué orden.
+- **Standings** por clase con SOF y número de coches, banderas de país,
+  licencia con safety rating, iRating estimado, posiciones ganadas,
+  paradas, última parada (vuelta y tiempo en el pit lane), distancia a ti
+  en pista, última y mejor vuelta y compuesto de neumático. Eliges qué
+  columnas ver y en qué orden.
 - **Radar** con la distancia exacta a los coches de alrededor.
 - **Mapa del circuito** con sectores, pit lane, colores por clase y posiciones.
   Algunos circuitos traen ya el mapa; en los demás se graba en tu primera
@@ -328,6 +343,9 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
   navegador** con esa dirección: el widget sale con fondo transparente,
   aunque uses "Captura de juego" y aunque lo tengas desactivado en tu
   pantalla. Solo se puede abrir desde tu propio PC.
+- **Tus canales**: en **Ajustes → Redes**, escribe tu canal de Twitch,
+  YouTube, Kick o TikTok y sale con su icono en la cabecera de Standings,
+  al tamaño que elijas.
 
 ### Conviene saber
 
