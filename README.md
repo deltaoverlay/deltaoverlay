@@ -28,8 +28,10 @@ The game is detected on its own, and each game keeps its own widget layout
 and options. In Le Mans Ultimate:
 
 - **Relative** shows each car's class, and **Standings** adds fuel (or
-  virtual energy) % and the tyre compound of every car, and online, each
-  driver's country flag.
+  virtual energy) % and the tyre compound of every car. Online, both show
+  each driver's badge (trusted, good, rookie, probation, warning…) in
+  qualifying and races, and Standings shows the country flags when at
+  least half of the drivers have one.
 - The session flag shows the distance to the incident under a local yellow.
 - **Energy**: virtual energy left, use per lap, laps it lasts, a target per
   lap to make it to the end (or to save a pit stop), how much to add and
@@ -212,8 +214,11 @@ El juego se detecta solo, y cada juego guarda su propia colocación y opciones
 de los widgets. En Le Mans Ultimate:
 
 - **Relative** enseña la categoría de cada coche, y **Standings** añade el %
-  de combustible (o energía virtual) y el compuesto de neumático de todos,
-  y online, la bandera del país de cada piloto.
+  de combustible (o energía virtual) y el compuesto de neumático de todos.
+  Online, los dos enseñan la insignia de cada piloto (de confianza, buen
+  piloto, novato, a prueba, peligroso…) en clasificación y carrera, y
+  Standings las banderas de país si al menos la mitad de los pilotos la
+  tiene.
 - La bandera de la sesión dice a cuántos metros está el incidente con
   amarilla local.
 - **Energía**: energía virtual que queda, gasto por vuelta, vueltas que
