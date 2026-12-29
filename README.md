@@ -4,6 +4,8 @@
 
 [**⬇ Download the latest version / Descargar la última versión**](https://github.com/deltaoverlay/deltaoverlay/releases/latest)
 
+[☕ Buy me a coffee / Invítame a un café](https://ko-fi.com/deltaoverlay)
+
 ![DeltaOverlay: standings, relative, coach, delta, radar, inputs, track map and fuel](img/en/overview.png)
 
 <sub>Images from the built-in demo race · Imágenes de la carrera de demostración incluida</sub>
@@ -195,6 +197,11 @@ antivirus software may be wary for the same reason.
 
 Open an [issue](https://github.com/deltaoverlay/deltaoverlay/issues) describing
 what happened.
+
+### Support the project
+
+DeltaOverlay is free, with nothing locked behind a payment. If it helps you
+on track, you can [buy me a coffee on Ko-fi](https://ko-fi.com/deltaoverlay).
 
 ---
 
@@ -389,6 +396,11 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
 
 Abre un [issue](https://github.com/deltaoverlay/deltaoverlay/issues) contando
 qué ha pasado.
+
+### Apoya el proyecto
+
+DeltaOverlay es gratis y no tiene nada de pago. Si te ayuda en pista, puedes
+[invitarme a un café en Ko-fi](https://ko-fi.com/deltaoverlay).
 
 ---
 
