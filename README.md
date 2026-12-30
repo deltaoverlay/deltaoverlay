@@ -28,11 +28,31 @@ separate layout for each one.
 2. Set the game to **borderless fullscreen** or **windowed**. No overlay can
    be seen in exclusive fullscreen.
 3. Run `deltaoverlay.exe`. An icon appears in the system tray, next to the
-   clock, and the widgets show up when you get on track.
+   clock, and the widgets show up when you get on track. The first time, the
+   settings open too; if you run it again, they come back.
 
 The first time, Windows may show **"Windows protected your PC"** because the
 program is not signed yet: click **More info** and then **Run anyway**. Some
 antivirus software may be wary for the same reason.
+
+<details>
+<summary><b>Can't see the overlay? Screen settings for each game</b></summary>
+
+Set the game to borderless, at the **same resolution as your monitor**:
+
+- **iRacing**: in the graphics options, untick **Full Screen** and **Border**.
+- **Le Mans Ultimate**: Settings → Graphics → **Window Mode** → **Borderless**.
+  If the picture looks wrong or you use triple screens, try **Windowed**.
+- **RaceRoom**: in the video options, set the window mode to **Borderless
+  Windowed**.
+
+If the Windows taskbar shows, click inside the game. If it stays, check that
+the resolution matches your monitor's.
+
+If nothing shows yet, remember that the widgets appear when you get on track.
+To try them without a game, turn on **Demo mode** in the tray menu.
+
+</details>
 
 ### Highlights
 
@@ -221,11 +241,33 @@ una colocación distinta para cada uno.
 2. Pon el juego en **pantalla completa sin bordes** o **en ventana**. En
    pantalla completa exclusiva no se ve ningún overlay.
 3. Ejecuta `deltaoverlay.exe`. Aparece un icono en la bandeja del sistema,
-   junto al reloj, y los widgets salen cuando entras a pista.
+   junto al reloj, y los widgets salen cuando entras a pista. La primera vez
+   se abren también los ajustes; si lo ejecutas otra vez, vuelven a salir.
 
 La primera vez Windows puede avisar con **"Windows protegió su PC"** porque el
 programa aún no está firmado: pulsa **Más información** y luego **Ejecutar de
 todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
+
+<details>
+<summary><b>¿No ves el overlay? Cómo poner la pantalla en cada juego</b></summary>
+
+Pon el juego sin bordes y con la **misma resolución que tu monitor**:
+
+- **iRacing**: en las opciones de gráficos, desmarca **Full Screen** y
+  **Border**.
+- **Le Mans Ultimate**: Ajustes → Gráficos → modo de ventana (**Window Mode**)
+  → **Borderless**. Si se ve mal o usas triple pantalla, prueba con
+  **Windowed**.
+- **RaceRoom**: en las opciones de vídeo, pon el modo de ventana en
+  **Borderless Windowed**.
+
+Si sale la barra de Windows, haz clic dentro del juego. Si sigue ahí, revisa
+que la resolución sea la de tu monitor.
+
+Si aún no sale nada, recuerda que los widgets aparecen al entrar en pista. Para
+probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
+
+</details>
 
 ### Lo más destacado
 
