@@ -45,6 +45,8 @@ antivirus software may be wary for the same reason.
 - **Rejoin alerts**: after going off or spinning, whether to wait or the way
   is clear.
 - **Live race positions** all the way round the lap, not only at the line.
+- **Made for streaming**: your Twitch, YouTube, Kick and TikTok channels, with
+  their icons, in the Standings header, and every widget ready for OBS.
 
 ### In each game
 
@@ -135,7 +137,8 @@ background, even with Game Capture, and even if it is turned off on your
 screen. It is only reachable from your own PC.
 
 In **Settings → Socials**, write your Twitch, YouTube, Kick or TikTok channel
-and it shows with its icon in the Standings header, at the size you choose.
+(one or several) and it shows with its icon in the Standings header, at the
+size you choose.
 
 </details>
 
@@ -236,6 +239,8 @@ todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
   la vía está libre.
 - **Posiciones en directo** en carrera durante toda la vuelta, no solo al
   pasar por meta.
+- **Pensado para directos**: tus canales de Twitch, YouTube, Kick y TikTok, con
+  su icono, en la cabecera de Standings, y todos los widgets listos para OBS.
 
 ### En cada juego
 
@@ -331,8 +336,9 @@ añade una **Fuente de navegador** con esa dirección: el widget sale con fondo
 transparente, aunque uses "Captura de juego" y aunque lo tengas desactivado en
 tu pantalla. Solo se puede abrir desde tu propio PC.
 
-En **Ajustes → Redes**, escribe tu canal de Twitch, YouTube, Kick o TikTok y
-sale con su icono en la cabecera de Standings, al tamaño que elijas.
+En **Ajustes → Redes**, escribe tu canal de Twitch, YouTube, Kick o TikTok
+(uno o varios) y sale con su icono en la cabecera de Standings, al tamaño que
+elijas.
 
 </details>
 
