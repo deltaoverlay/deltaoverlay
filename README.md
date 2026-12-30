@@ -4,7 +4,7 @@
 
 [**⬇ Download the latest version / Descargar la última versión**](https://github.com/deltaoverlay/deltaoverlay/releases/latest)
 
-[☕ Buy me a coffee / Invítame a un café](https://ko-fi.com/deltaoverlay)
+[💬 Discord](https://discord.gg/Skg4Rv4VqC) · [☕ Buy me a coffee / Invítame a un café](https://ko-fi.com/deltaoverlay)
 
 ![DeltaOverlay: standings, relative, coach, delta, radar, inputs, track map and fuel](img/en/overview.png)
 
@@ -94,7 +94,7 @@ Each one is optional and has its own size, theme and options.
 
 ![Standings in iRacing](img/en/standings.png)
 
-![Standings in Le Mans Ultimate](img/en/standings_lmu.png)
+![DeltaOverlay in Le Mans Ultimate: badges, tyres, damage and energy](img/en/overview_lmu.png)
 
 <details>
 <summary><b>See the other widgets</b></summary>
@@ -188,7 +188,8 @@ Nothing about you is sent. Settings are saved in `%APPDATA%\DeltaOverlay`.
 ### Good to know
 
 - It does not work in VR.
-- It is an early version. If something goes wrong, open an
+- It is an early version. If something goes wrong, tell us on
+  [Discord](https://discord.gg/Skg4Rv4VqC) or open an
   [issue](https://github.com/deltaoverlay/deltaoverlay/issues) describing what
   you were doing. If you are asked for data, turn on **Settings → General →
   Save diagnostics next to the program** and send the `diagnostico` folder; it
@@ -288,7 +289,7 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
 
 ![Standings en iRacing](img/es/standings.png)
 
-![Standings en Le Mans Ultimate](img/es/standings_lmu.png)
+![DeltaOverlay en Le Mans Ultimate: insignias, neumáticos, daños y energía](img/es/overview_lmu.png)
 
 <details>
 <summary><b>Ver los demás widgets</b></summary>
@@ -384,7 +385,8 @@ No envía nada tuyo. La configuración se guarda en `%APPDATA%\DeltaOverlay`.
 ### Conviene saber
 
 - No funciona en realidad virtual.
-- Es una versión temprana. Si algo falla, abre un
+- Es una versión temprana. Si algo falla, cuéntalo en
+  [Discord](https://discord.gg/Skg4Rv4VqC) o abre un
   [issue](https://github.com/deltaoverlay/deltaoverlay/issues) contando qué
   hacías. Si se te piden datos, activa **Ajustes → General → Guardar
   diagnóstico junto al programa** y manda la carpeta `diagnostico`; se queda en
