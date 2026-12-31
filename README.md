@@ -198,7 +198,7 @@ affiliated with the brands, that pack or that dataset.
 <details>
 <summary><b>What it connects to</b></summary>
 
-- **GitHub**, at startup, to check for a new version. Turn it off in
+- **GitHub**, at startup and once a day, to check for a new version. Turn it off in
   **Settings → General → Notify about new versions**.
 - **danrazor.net** and **jsDelivr**, when a car has no logo. jsDelivr only gets
   the brand name. Turn it off in **Settings → General → Download missing car
@@ -420,8 +420,8 @@ tiene relación con las marcas, ni con ese pack ni con ese conjunto.
 <details>
 <summary><b>A qué se conecta</b></summary>
 
-- **GitHub**, al arrancar, para ver si hay versión nueva. Se desactiva en
-  **Ajustes → General → Avisar de versiones nuevas**.
+- **GitHub**, al arrancar y una vez al día, para ver si hay versión nueva. Se
+  desactiva en **Ajustes → General → Avisar de versiones nuevas**.
 - **danrazor.net** y **jsDelivr**, cuando a un coche le falta el logo. A
   jsDelivr solo le llega el nombre de la marca. Se desactiva en **Ajustes →
   General → Bajar los logos de coches que falten**.
