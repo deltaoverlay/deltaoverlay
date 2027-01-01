@@ -73,7 +73,8 @@ To try them without a game, turn on **Demo mode** in the tray menu.
 **iRacing**
 - Licence with safety rating, estimated iRating change and SOF of each class.
 - Country flags, and the tyre compound of every car.
-- Radar with the exact distance to the cars around you.
+- Radar with the exact distance to the cars around you and a light on the side
+  where someone is.
 - Repair time, fast repairs left and incidents.
 
 **Le Mans Ultimate**
@@ -84,7 +85,8 @@ To try them without a game, turn on **Demo mode** in the tray menu.
 - Damage by area of the car, seen from above.
 - Fuel (or virtual energy) and tyre compound of every car in Standings.
 - Online, each driver's badge in qualifying and races.
-- The radar starts turned off because the game has its own.
+- Radar with the real position of every car around you. It starts turned off
+  because the game has its own.
 
 **RaceRoom**
 - Online, each driver's rating and reputation, and the SOF of each class.
@@ -92,7 +94,9 @@ To try them without a game, turn on **Demo mode** in the tray menu.
 - Tyres: temperature across each one, pressure, tread left and brakes.
 - Penalties with their type: drive-through, or stop and go with the seconds to
   stop.
-- Not available: radar, country flags, and other cars' fuel and tyres.
+- Radar with the real position of every car around you, turned off at first
+  because the game has its own.
+- Not available: country flags, and other cars' fuel and tyres.
 
 ### Widgets
 
@@ -102,7 +106,8 @@ Each one is optional and has its own size, theme and options.
   someone is about to lap you.
 - **Standings**: by class, with the columns you want in the order you want.
 - **Track map**: sectors, pit lane, class colours and positions.
-- **Fuel**: use per lap, laps left (also in timed races) and fuel to add.
+- **Fuel**: use per lap, laps left (also in timed races) and fuel to add. In
+  Le Mans Ultimate, virtual energy next to it, in the same widget.
 - **Delta**: against your best, optimal or session lap.
 - **Lap times**: current lap and sectors, in purple, green or yellow.
 - **Pit helper**: distance to the pit cones, speed limit and what you asked
@@ -111,8 +116,8 @@ Each one is optional and has its own size, theme and options.
   left and temperatures.
 - **Inputs**: pedals, gear, steering, speed and pit limiter.
 - **LED panels** for flag and gear, and **start lights**.
-- **Coach**, **track alerts**, **radar**, **damage**, **energy** and
-  **tyres**, described above.
+- **Coach**, **track alerts**, **radar**, **damage** and **tyres**,
+  described above.
 
 ![Standings in iRacing](img/en/standings.png)
 
@@ -125,12 +130,12 @@ Each one is optional and has its own size, theme and options.
 |:-:|:-:|
 | ![Relative](img/en/relative.png) | ![Coach](img/en/coach.png) |
 | ![Pit helper](img/en/pit.png) | ![Track alerts: rejoin](img/en/rejoin.png) ![Track alerts: multiclass traffic](img/en/traffic.png) |
-| ![Energy (LMU)](img/en/energy.png) | ![Tyres (LMU)](img/en/tyres.png) |
+| ![Fuel and virtual energy (LMU)](img/en/fuel_lmu.png) | ![Tyres (LMU)](img/en/tyres.png) |
 | ![Fuel](img/en/fuel.png) | ![Lap times](img/en/laps.png) |
 | ![Damage](img/en/damage.png) | ![Track map](img/en/trackmap.png) |
 | ![Session](img/en/sessioninfo.png) | ![Inputs](img/en/inputs.png) |
 | ![Delta](img/en/delta.png) | ![LED flag](img/en/ledflag.png) ![LED gear](img/en/ledgear.png) |
-| ![Start lights](img/en/ledlights.png) | |
+| ![Start lights](img/en/ledlights.png) | ![Radar (LMU and RaceRoom)](img/en/radar_lmu.png) |
 
 </details>
 
@@ -289,7 +294,8 @@ probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
 **iRacing**
 - Licencia con safety rating, iRating estimado y SOF de cada clase.
 - Banderas de país y compuesto de neumático de cada coche.
-- Radar con la distancia exacta a los coches de alrededor.
+- Radar con la distancia exacta a los coches de alrededor y una luz hacia el
+  lado donde va alguien.
 - Tiempo de reparación, reparaciones rápidas que quedan e incidentes.
 
 **Le Mans Ultimate**
@@ -300,7 +306,8 @@ probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
 - Daños por zona, con el coche visto desde arriba.
 - Combustible (o energía virtual) y compuesto de todos los coches en Standings.
 - Online, la insignia de cada piloto en clasificación y carrera.
-- El radar viene apagado porque el juego ya trae uno.
+- Radar con la posición real de los coches de alrededor. Viene apagado porque
+  el juego ya trae uno.
 
 **RaceRoom**
 - Online, rating y reputación de cada piloto, y SOF de cada clase.
@@ -309,7 +316,9 @@ probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
   frenos.
 - Sanciones con su tipo: drive-through, o stop and go con los segundos de
   parada.
-- No disponible: radar, banderas de país, y combustible y neumáticos de los
+- Radar con la posición real de los coches de alrededor, apagado de primeras
+  porque el juego ya trae uno.
+- No disponible: banderas de país, y combustible y neumáticos de los
   demás.
 
 ### Widgets
@@ -322,7 +331,8 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
   quieras.
 - **Mapa del circuito**: sectores, pit lane, colores por clase y posiciones.
 - **Combustible**: gasto por vuelta, vueltas restantes (también en carreras
-  por tiempo) y cuánto repostar.
+  por tiempo) y cuánto repostar. En Le Mans Ultimate, con la energía virtual
+  al lado, en el mismo widget.
 - **Delta**: contra tu mejor vuelta, la óptima o la de la sesión.
 - **Tiempos de vuelta**: vuelta en curso y sectores, en lila, verde o amarillo.
 - **Boxes**: distancia a los conos, límite de velocidad y lo pedido para la
@@ -331,7 +341,7 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
   restantes y temperaturas.
 - **Inputs**: pedales, marcha, volante, velocidad y limitador de boxes.
 - **Paneles LED** de bandera y marcha, y **semáforo de salida**.
-- **Copiloto**, **avisos de pista**, **radar**, **daños**, **energía** y
+- **Copiloto**, **avisos de pista**, **radar**, **daños** y
   **neumáticos**, explicados arriba.
 
 ![Standings en iRacing](img/es/standings.png)
@@ -345,12 +355,12 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
 |:-:|:-:|
 | ![Relative](img/es/relative.png) | ![Copiloto](img/es/coach.png) |
 | ![Boxes](img/es/pit.png) | ![Avisos de pista: reincorporación](img/es/rejoin.png) ![Avisos de pista: tráfico multiclase](img/es/traffic.png) |
-| ![Energía (LMU)](img/es/energy.png) | ![Neumáticos (LMU)](img/es/tyres.png) |
+| ![Combustible y energía virtual (LMU)](img/es/fuel_lmu.png) | ![Neumáticos (LMU)](img/es/tyres.png) |
 | ![Combustible](img/es/fuel.png) | ![Tiempos de vuelta](img/es/laps.png) |
 | ![Daños](img/es/damage.png) | ![Mapa](img/es/trackmap.png) |
 | ![Sesión](img/es/sessioninfo.png) | ![Inputs](img/es/inputs.png) |
 | ![Delta](img/es/delta.png) | ![Bandera LED](img/es/ledflag.png) ![Marcha LED](img/es/ledgear.png) |
-| ![Semáforo](img/es/ledlights.png) | |
+| ![Semáforo](img/es/ledlights.png) | ![Radar (LMU y RaceRoom)](img/es/radar_lmu.png) |
 
 </details>
 
