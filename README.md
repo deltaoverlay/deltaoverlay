@@ -35,6 +35,11 @@ The first time, Windows may show **"Windows protected your PC"** because the
 program is not signed yet: click **More info** and then **Run anyway**. Some
 antivirus software may be wary for the same reason.
 
+**Updating**: when there is a new version, the program tells you. From 0.3.11
+on, press **Update now** in **Settings → General**: it downloads it, checks that
+it is signed by us, installs it and opens again with everything as it was. From
+an older version, download the zip once more by hand; your settings are kept.
+
 <details>
 <summary><b>Can't see the overlay? Screen settings for each game</b></summary>
 
@@ -64,9 +69,12 @@ To try them without a game, turn on **Demo mode** in the tray menu.
   corner.
 - **Rejoin alerts**: after going off or spinning, whether to wait or the way
   is clear.
+- **Pit strategy**: in a race, what happens if you pit now: the time you lose,
+  the position you rejoin in and the cars around you.
 - **Live race positions** all the way round the lap, not only at the line.
 - **Made for streaming**: your Twitch, YouTube, Kick and TikTok channels, with
-  their icons, in the Standings header, and every widget ready for OBS.
+  their icons, in the Standings header, every widget ready for OBS and a cover
+  that hides your setup when you open the garage.
 
 ### In each game
 
@@ -112,6 +120,9 @@ Each one is optional and has its own size, theme and options.
 - **Lap times**: current lap and sectors, in purple, green or yellow.
 - **Pit helper**: distance to the pit cones, speed limit and what you asked
   for in the stop.
+- **Strategy** (off at first): besides the above, the last lap you can wait for
+  with the fuel or energy you have. The time lost in the pits is measured from
+  everyone's stops; until the first one it is an estimate, marked with "~".
 - **Session**: flag, distance to the incident under a yellow, time or laps
   left and temperatures.
 - **Inputs**: pedals, gear, steering, speed and pit limiter.
@@ -136,6 +147,7 @@ Each one is optional and has its own size, theme and options.
 | ![Session](img/en/sessioninfo.png) | ![Inputs](img/en/inputs.png) |
 | ![Delta](img/en/delta.png) | ![LED flag](img/en/ledflag.png) ![LED gear](img/en/ledgear.png) |
 | ![Start lights](img/en/ledlights.png) | ![Radar (LMU and RaceRoom)](img/en/radar_lmu.png) |
+| ![Strategy](img/en/strategy.png) | |
 
 </details>
 
@@ -160,6 +172,11 @@ widget you want (for example `http://127.0.0.1:8181/standings`). In OBS, add a
 **Browser** source with that address: the widget shows with a transparent
 background, even with Game Capture, and even if it is turned off on your
 screen. It is only reachable from your own PC.
+
+On that same page, **Garage cover** is an opaque screen that hides your setup.
+Add it as another Browser source, on top of everything and full screen: it shows
+by itself when you open the garage. Le Mans Ultimate does not say when the
+garage is open, so there it shows whenever you are out of the car.
 
 In **Settings → Socials**, write your Twitch, YouTube, Kick or TikTok channel
 (one or several) and it shows with its icon in the Standings header, at the
@@ -204,7 +221,8 @@ affiliated with the brands, that pack or that dataset.
 <summary><b>What it connects to</b></summary>
 
 - **GitHub**, at startup and once a day, to check for a new version. Turn it off in
-  **Settings → General → Notify about new versions**.
+  **Settings → General → Notify about new versions**. The new version is only
+  downloaded if you press **Update now**.
 - **danrazor.net** and **jsDelivr**, when a car has no logo. jsDelivr only gets
   the brand name. Turn it off in **Settings → General → Download missing car
   logos**.
@@ -253,6 +271,12 @@ La primera vez Windows puede avisar con **"Windows protegió su PC"** porque el
 programa aún no está firmado: pulsa **Más información** y luego **Ejecutar de
 todas formas**. Algún antivirus puede desconfiar por el mismo motivo.
 
+**Para actualizar**: cuando hay versión nueva, el programa te avisa. Desde la
+0.3.11, pulsa **Actualizar ahora** en **Ajustes → General**: la descarga,
+comprueba que está firmada por nosotros, la instala y se vuelve a abrir con todo
+como estaba. Desde una versión anterior, descarga el zip a mano una vez más; tu
+configuración se conserva.
+
 <details>
 <summary><b>¿No ves el overlay? Cómo poner la pantalla en cada juego</b></summary>
 
@@ -284,10 +308,13 @@ probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
   en qué curva.
 - **Avisos al volver a pista**: tras una salida o un trompo, si toca esperar o
   la vía está libre.
+- **Estrategia de paradas**: en carrera, qué pasa si paras ahora: cuánto tiempo
+  pierdes, en qué puesto sales y entre qué coches.
 - **Posiciones en directo** en carrera durante toda la vuelta, no solo al
   pasar por meta.
 - **Pensado para directos**: tus canales de Twitch, YouTube, Kick y TikTok, con
-  su icono, en la cabecera de Standings, y todos los widgets listos para OBS.
+  su icono, en la cabecera de Standings, todos los widgets listos para OBS y una
+  pantalla que tapa tus reglajes al abrir el garaje.
 
 ### En cada juego
 
@@ -337,6 +364,10 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
 - **Tiempos de vuelta**: vuelta en curso y sectores, en lila, verde o amarillo.
 - **Boxes**: distancia a los conos, límite de velocidad y lo pedido para la
   parada.
+- **Estrategia** (apagado de primeras): además de lo de arriba, hasta qué vuelta
+  puedes esperar con el combustible o la energía que llevas. El tiempo que se
+  pierde en boxes se mide con las paradas de todos; hasta la primera es una
+  estimación, marcada con "~".
 - **Sesión**: bandera, distancia al incidente con amarilla, tiempo o vueltas
   restantes y temperaturas.
 - **Inputs**: pedales, marcha, volante, velocidad y limitador de boxes.
@@ -361,6 +392,7 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
 | ![Sesión](img/es/sessioninfo.png) | ![Inputs](img/es/inputs.png) |
 | ![Delta](img/es/delta.png) | ![Bandera LED](img/es/ledflag.png) ![Marcha LED](img/es/ledgear.png) |
 | ![Semáforo](img/es/ledlights.png) | ![Radar (LMU y RaceRoom)](img/es/radar_lmu.png) |
+| ![Estrategia](img/es/strategy.png) | |
 
 </details>
 
@@ -387,6 +419,11 @@ widget que quieras (por ejemplo `http://127.0.0.1:8181/standings`). En OBS,
 añade una **Fuente de navegador** con esa dirección: el widget sale con fondo
 transparente, aunque uses "Captura de juego" y aunque lo tengas desactivado en
 tu pantalla. Solo se puede abrir desde tu propio PC.
+
+En esa misma página, **Tapar garaje** es una pantalla opaca que esconde tus
+reglajes. Añádela como otra fuente de navegador, encima de todo y a pantalla
+completa: sale sola al abrir el garaje. Le Mans Ultimate no dice cuándo está
+abierto, así que ahí sale siempre que no estás en el coche.
 
 En **Ajustes → Redes**, escribe tu canal de Twitch, YouTube, Kick o TikTok
 (uno o varios) y sale con su icono en la cabecera de Standings, al tamaño que
@@ -431,7 +468,8 @@ tiene relación con las marcas, ni con ese pack ni con ese conjunto.
 <summary><b>A qué se conecta</b></summary>
 
 - **GitHub**, al arrancar y una vez al día, para ver si hay versión nueva. Se
-  desactiva en **Ajustes → General → Avisar de versiones nuevas**.
+  desactiva en **Ajustes → General → Avisar de versiones nuevas**. La versión
+  nueva solo se descarga si pulsas **Actualizar ahora**.
 - **danrazor.net** y **jsDelivr**, cuando a un coche le falta el logo. A
   jsDelivr solo le llega el nombre de la marca. Se desactiva en **Ajustes →
   General → Bajar los logos de coches que falten**.
