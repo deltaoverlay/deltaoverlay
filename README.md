@@ -97,14 +97,17 @@ To try them without a game, turn on **Demo mode** in the tray menu.
   because the game has its own.
 
 **RaceRoom**
-- Online, each driver's rating and reputation, and the SOF of each class.
+- Online, each driver's rating, reputation and country flag, and the SOF of each
+  class.
+- The game's own flags and warnings: slow car ahead, distance to the yellow, track
+  cuts and the seconds left to give back.
 - Damage to engine, gearbox, aero and suspension.
 - Tyres: temperature across each one, pressure, tread left and brakes.
 - Penalties with their type: drive-through, or stop and go with the seconds to
   stop.
 - Radar with the real position of every car around you, turned off at first
   because the game has its own.
-- Not available: country flags, and other cars' fuel and tyres.
+- Not available: other cars' fuel and tyres.
 
 ### Widgets
 
@@ -123,8 +126,8 @@ Each one is optional and has its own size, theme and options.
 - **Strategy** (off at first): besides the above, the last lap you can wait for
   with the fuel or energy you have. The time lost in the pits is measured from
   everyone's stops; until the first one it is an estimate, marked with "~".
-- **Session**: flag, distance to the incident under a yellow, time or laps
-  left and temperatures.
+- **Session**: your class position in big, flag, distance to the incident under a
+  yellow, time or laps left and temperatures.
 - **Inputs**: pedals, gear, steering, speed and pit limiter.
 - **LED panels** for flag and gear, and **start lights**.
 - **Coach**, **track alerts**, **radar**, **damage** and **tyres**,
@@ -226,6 +229,9 @@ affiliated with the brands, that pack or that dataset.
 - **danrazor.net** and **jsDelivr**, when a car has no logo. jsDelivr only gets
   the brand name. Turn it off in **Settings → General → Download missing car
   logos**.
+- **game.raceroom.com**, only if you race online in RaceRoom: once a week it
+  downloads the public list of drivers to show their country flags. Turn it off in
+  **Settings → General → Country flags in RaceRoom**.
 
 Nothing about you is sent. Settings are saved in `%APPDATA%\DeltaOverlay`.
 
@@ -337,7 +343,10 @@ probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
   el juego ya trae uno.
 
 **RaceRoom**
-- Online, rating y reputación de cada piloto, y SOF de cada clase.
+- Online, rating, reputación y bandera de país de cada piloto, y SOF de cada
+  clase.
+- Las banderas y avisos del juego: coche lento delante, distancia a la amarilla,
+  recortes y los segundos que te faltan por devolver.
 - Daños de motor, cambio, aerodinámica y suspensión.
 - Neumáticos: temperatura a lo ancho de cada uno, presión, banda que queda y
   frenos.
@@ -345,8 +354,7 @@ probarlos sin juego, activa el **Modo demo** en el menú de la bandeja.
   parada.
 - Radar con la posición real de los coches de alrededor, apagado de primeras
   porque el juego ya trae uno.
-- No disponible: banderas de país, y combustible y neumáticos de los
-  demás.
+- No disponible: combustible y neumáticos de los demás.
 
 ### Widgets
 
@@ -368,8 +376,8 @@ Cada uno es opcional y tiene su tamaño, su tema y sus opciones.
   puedes esperar con el combustible o la energía que llevas. El tiempo que se
   pierde en boxes se mide con las paradas de todos; hasta la primera es una
   estimación, marcada con "~".
-- **Sesión**: bandera, distancia al incidente con amarilla, tiempo o vueltas
-  restantes y temperaturas.
+- **Sesión**: tu posición en la clase en grande, bandera, distancia al incidente
+  con amarilla, tiempo o vueltas restantes y temperaturas.
 - **Inputs**: pedales, marcha, volante, velocidad y limitador de boxes.
 - **Paneles LED** de bandera y marcha, y **semáforo de salida**.
 - **Copiloto**, **avisos de pista**, **radar**, **daños** y
@@ -473,6 +481,9 @@ tiene relación con las marcas, ni con ese pack ni con ese conjunto.
 - **danrazor.net** y **jsDelivr**, cuando a un coche le falta el logo. A
   jsDelivr solo le llega el nombre de la marca. Se desactiva en **Ajustes →
   General → Bajar los logos de coches que falten**.
+- **game.raceroom.com**, solo si corres online en RaceRoom: una vez por semana
+  baja la lista pública de pilotos para poner sus banderas de país. Se desactiva
+  en **Ajustes → General → Banderas de país en RaceRoom**.
 
 No envía nada tuyo. La configuración se guarda en `%APPDATA%\DeltaOverlay`.
 

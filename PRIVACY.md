@@ -4,7 +4,7 @@
 
 ## English
 
-*DeltaOverlay, last updated 1 January 2027.*
+*DeltaOverlay, last updated 2 January 2027.*
 
 DeltaOverlay does not collect, store on any server, share or sell personal
 data. It has no accounts, ads, analytics or tracking.
@@ -22,6 +22,10 @@ driver names. It is never sent on its own: only you can share it.
 
 - **danrazor.net** and **jsDelivr**, to download car brand logos you are
   missing. You can turn it off in Settings → General.
+- **game.raceroom.com**, only if you race online in RaceRoom: once a week it
+  downloads the public list of drivers to show their country flags. Only each
+  driver's number and country are kept, on your PC. You can turn it off in
+  Settings → General.
 - **GitHub**, to check for a new version and, if you press "Update now", to
   download it. Only in the version downloaded from
   GitHub, not in the Microsoft Store one. You can turn it off in Settings →
@@ -42,7 +46,7 @@ program's folder.
 
 ## Español
 
-*DeltaOverlay, actualizada el 1 de enero de 2027.*
+*DeltaOverlay, actualizada el 2 de enero de 2027.*
 
 DeltaOverlay no recoge, no guarda en ningún servidor, no comparte ni vende datos
 personales. No tiene cuentas, anuncios, analíticas ni seguimiento.
@@ -62,6 +66,10 @@ puedes compartir tú.
 
 - **danrazor.net** y **jsDelivr**, para bajar los logos de marcas de coches que
   te falten. Se desactiva en Ajustes → General.
+- **game.raceroom.com**, solo si corres online en RaceRoom: una vez por semana
+  baja la lista pública de pilotos para poner sus banderas de país. Solo se
+  guardan, en tu PC, el número y el país de cada piloto. Se desactiva en
+  Ajustes → General.
 - **GitHub**, para ver si hay una versión nueva y, si pulsas "Actualizar ahora",
   para descargarla. Solo en la versión descargada
   de GitHub, no en la de la Microsoft Store. Se desactiva en Ajustes → General.
